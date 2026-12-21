@@ -3,10 +3,12 @@
     padding: 0;
     box-sizing: border-box;
 }
-.box{
-    background-color: white;
-    color: black;
-    padding:10px;
-    height: 100px;
-    width: 100px;
+
+.img{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: 100%;
+    
 }
