@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tailwindcss</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <nav class="sticky top-0 z-10 flex flex-col items-center
+ justify-between gap-2 bg-slate-900 p-4 text-white
+ md:flex-row">
+ <strong>slakkn_fe_071226</strong>
+ <div class="flex gap-6">
+ <a class="hover:underline" href="#join">Join</a>
+ <a class="hover:underline" href="#courses">Courses</a>
+ <a class="hover:underline" href="#plan">Plan</a>
+ </div>
+</nav>
+<form id="join" class="mx-auto max-w-xl scroll-mt-24 p-5"
+ onsubmit="event.preventDefault(); this.lastElementChild.value='Valid email'">
+ <label for="email" class="font-semibold">Join the study group</label>
+ <div class="mt-2 flex flex-col gap-2 sm:flex-row">
+ <input id="email" type="email" placeholder=""
+ required class="w-full min-w-0 rounded-lg border p-2
+ focus:ring-2 focus:ring-blue-600">
+ <button class="rounded-lg bg-teal-800 hover:bg-teal-900 px-5 py-2 text-white">
+ Join
+ </button>
+ </div>
+ <output class="block text-teal-800"></output>
+</form>
+<section id="courses" class="scroll-mt-24 bg-slate-100 p-5">
+ <h2 class="mb-3 text-xl font-bold">Courses</h2>
+ <div class="grid gap-4 md:grid-cols-3">
+ <article class="rounded-2xl bg-white p-4 shadow-md hover:shadow-lg">
+ <h3 class="font-bold text-blue-800">HTML basics</h3>
+ <p class="text-sm">Build a page with tags.</p>
+ </article>
+ <article class="rounded-2xl bg-white p-4 shadow-md hover:shadow-lg">
+ <h3 class="font-bold text-teal-800">CSS layouts</h3>
+ <p class="text-sm">Practise Grid and Flexbox.</p>
+ </article>
+ <article class="rounded-2xl bg-white p-4 shadow-md hover:shadow-lg">
+ <h3 class="font-bold text-teal-800">javascript</h3>
+ </article>
+ 
+ </div>
+</section>
+<section id="plan" class="scroll-mt-24 overflow-x-auto p-5">
+ <h2 class="mb-3 text-xl font-bold">Study plan</h2>
+ <table class="w-full min-w-[420px] text-left text-sm">
+ <thead class="bg-teal-800 text-white"><tr>
+ <th class="p-3">Day</th><th class="p-3">Topic</th>
+ </tr></thead>
+ <tbody>
+ <tr class="even:bg-slate-100"><td class="p-3">Monday</td>
+ <td class="p-3">HTML</td></tr>
+ <tr class="even:bg-slate-100"><td class="p-3">Tuesday</td>
+ <td class="p-3">CSS</td></tr>
+ <tr class="even:bg-slate-100"><td class="p-3">wednesday</td>
+ <td class="p-3">javascript</td></tr>
+ 
+ </tbody></table>
+</section>
+</body>
+</html>
