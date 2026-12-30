@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ifelseifelse</title>
+</head>
+<body>
+    <script>
+        let tamil=85;
+        let english=75;
+        let maths=90;
+        let science=80;
+        let social=70;
+        let total=tamil+english+maths+science+social
+        let percentage=(total/500)*100
+        console.log(total)
+        console.log(percentage)
+        let result
+        if(tamil>35||english>35||maths>35||science>35||social>35){
+            result="pass"
+        }
+        console.log(result)
+        let grade
+         if(percentage>=90){
+            grade="a+"
+        }
+        else if(percentage>=80){
+            grade="a"
+        }
+         else if(percentage>=70){
+            grade="b"
+        }
+        else if(percentage>=60){
+            grade="c"
+        }
+        else if(percentage>=50){
+            grade="d"
+        }
+        console.log(grade)
+    </script>
+</body>
+</html>
